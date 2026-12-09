@@ -76,6 +76,7 @@ No account, no tracking cookies, no paywall. The site is static: no database and
 | Federal Reserve | [RSS](https://www.federalreserve.gov/feeds/press_all.xml) | `macro` `fed` `rates` |
 | Nasdaq Investing | [RSS](https://www.nasdaq.com/feed/rssoutbound?category=Investing) | `news` `analysis` `stock` |
 | RealMarketAPI | [RSS](https://realmarketapi.com/feed.xml) | `forex` `commodities` `stock` |
+| ScoutEye | [RSS](https://piddypids.github.io/Scouteye/rss.xml) | `macro` `uk` `calendar` |
 | Zero Hedge | [RSS](https://feeds.feedburner.com/zerohedge/feed) | `macro` `gold` `contrarian` |
 
 ## Contributing
