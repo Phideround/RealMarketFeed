@@ -185,6 +185,17 @@
         "description": "Top stories from MarketWatch covering stocks, bonds, and market trends."
     },
     {
+        "name": "Moon Catcher Wire",
+        "url": "https://www.mooncatcherwire.com/blog/feed.xml",
+        "category": "crypto",
+        "tags": [
+            "crypto",
+            "news",
+            "bitcoin"
+        ],
+        "description": "Daily crypto market blog summarising the day's crypto news and its market tone."
+    },
+    {
         "name": "Motley Fool",
         "url": "https://www.fool.com/feeds/index.aspx",
         "category": "stocks",

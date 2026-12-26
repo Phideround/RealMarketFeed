@@ -43,6 +43,7 @@ No account, no tracking cookies, no paywall. The site is static: no database and
 | CoinDesk | [RSS](https://www.coindesk.com/arc/outboundfeeds/rss/) | `btc` `crypto` `news` |
 | CoinTelegraph | [RSS](https://cointelegraph.com/rss) | `btc` `eth` `crypto` |
 | Decrypt | [RSS](https://decrypt.co/feed) | `crypto` `web3` `defi` |
+| Moon Catcher Wire | [RSS](https://www.mooncatcherwire.com/blog/feed.xml) | `crypto` `news` `bitcoin` |
 | The Block | [RSS](https://www.theblock.co/rss.xml) | `crypto` `institutional` |
 | The Defiant | [RSS](https://thedefiant.io/api/feed) | `defi` `eth` `news` |
 
