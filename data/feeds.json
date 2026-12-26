@@ -218,6 +218,17 @@
         "description": "Real-time and historical market data APIs for developers and traders."
     },
     {
+        "name": "ScoutEye",
+        "url": "https://piddypids.github.io/Scouteye/rss.xml",
+        "category": "macro",
+        "tags": [
+            "macro",
+            "uk",
+            "calendar"
+        ],
+        "description": "Weekday briefing of official US and UK releases, yields and filings, in UK times. Information only."
+    },
+    {
         "name": "Seeking Alpha",
         "url": "https://seekingalpha.com/market_currents.xml",
         "category": "stocks",
